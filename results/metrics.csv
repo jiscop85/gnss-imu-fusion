@@ -1,0 +1,211 @@
+run,outage_s,scope,method,epochs,rmse_m,p95_m,max_m,availability
+tokyo/run1,0,all,GNSS hold,11842,15.97,38.027,169.148,1.0
+tokyo/run1,0,all,GNSS const. velocity,11842,53.382,34.237,499.904,1.0
+tokyo/run1,0,all,ESKF,11842,12.48,20.511,152.563,1.0
+tokyo/run1,0,all,ESKF + constraints,11842,5.902,17.412,30.273,1.0
+tokyo/run1,0,all,Smoother (offline),11842,4.688,11.385,22.688,1.0
+tokyo/run1,10,all,GNSS hold,11842,19.65,38.742,169.148,1.0
+tokyo/run1,10,outage,GNSS hold,1000,39.928,84.432,111.27,1.0
+tokyo/run1,10,all,GNSS const. velocity,11842,53.47,36.149,499.904,1.0
+tokyo/run1,10,outage,GNSS const. velocity,1000,13.4,38.97,48.653,1.0
+tokyo/run1,10,all,ESKF,11842,12.382,21.983,152.024,1.0
+tokyo/run1,10,outage,ESKF,1000,6.611,7.596,28.286,1.0
+tokyo/run1,10,all,ESKF + constraints,11842,5.996,17.905,28.504,1.0
+tokyo/run1,10,outage,ESKF + constraints,1000,6.64,6.772,28.186,1.0
+tokyo/run1,10,all,Smoother (offline),11842,5.169,15.386,22.969,1.0
+tokyo/run1,10,outage,Smoother (offline),1000,4.85,14.982,17.599,1.0
+tokyo/run1,30,all,GNSS hold,11842,64.307,186.104,294.965,1.0
+tokyo/run1,30,outage,GNSS hold,2996,89.661,206.154,294.965,1.0
+tokyo/run1,30,all,GNSS const. velocity,11842,103.195,103.136,919.291,1.0
+tokyo/run1,30,outage,GNSS const. velocity,2996,50.944,118.509,187.999,1.0
+tokyo/run1,30,all,ESKF,11842,12.331,23.817,137.873,1.0
+tokyo/run1,30,outage,ESKF,2996,8.015,26.805,30.071,1.0
+tokyo/run1,30,all,ESKF + constraints,11842,8.551,22.174,110.479,1.0
+tokyo/run1,30,outage,ESKF + constraints,2996,8.25,23.162,47.101,1.0
+tokyo/run1,30,all,Smoother (offline),11842,5.428,15.348,23.878,1.0
+tokyo/run1,30,outage,Smoother (offline),2996,5.003,14.988,22.077,1.0
+tokyo/run1,60,all,GNSS hold,11842,108.801,248.767,486.256,1.0
+tokyo/run1,60,outage,GNSS hold,5677,148.587,302.448,486.256,1.0
+tokyo/run1,60,all,GNSS const. velocity,11842,145.415,344.135,919.291,1.0
+tokyo/run1,60,outage,GNSS const. velocity,5677,159.202,367.882,504.516,1.0
+tokyo/run1,60,all,ESKF,11842,18.837,38.112,143.292,1.0
+tokyo/run1,60,outage,ESKF,5677,21.299,46.519,123.432,1.0
+tokyo/run1,60,all,ESKF + constraints,11842,25.719,34.563,312.819,1.0
+tokyo/run1,60,outage,ESKF + constraints,5677,36.562,65.476,312.819,1.0
+tokyo/run1,60,all,Smoother (offline),11842,5.136,11.936,24.274,1.0
+tokyo/run1,60,outage,Smoother (offline),5677,4.826,12.223,22.612,1.0
+tokyo/run2,0,all,GNSS hold,9020,8.461,4.929,114.614,1.0
+tokyo/run2,0,all,GNSS const. velocity,9020,5.24,4.572,78.675,1.0
+tokyo/run2,0,all,ESKF,9020,1.206,2.245,19.512,1.0
+tokyo/run2,0,all,ESKF + constraints,9020,0.797,2.027,4.895,1.0
+tokyo/run2,0,all,Smoother (offline),9020,0.702,1.666,2.403,1.0
+tokyo/run2,10,all,GNSS hold,9020,14.969,29.557,122.765,1.0
+tokyo/run2,10,outage,GNSS hold,750,43.112,91.413,122.765,1.0
+tokyo/run2,10,all,GNSS const. velocity,9020,6.229,7.411,78.675,1.0
+tokyo/run2,10,outage,GNSS const. velocity,750,12.419,27.66,48.997,1.0
+tokyo/run2,10,all,ESKF,9020,1.206,2.205,19.489,1.0
+tokyo/run2,10,outage,ESKF,750,0.72,1.306,2.408,1.0
+tokyo/run2,10,all,ESKF + constraints,9020,0.843,1.917,5.667,1.0
+tokyo/run2,10,outage,ESKF + constraints,750,0.928,1.828,3.805,1.0
+tokyo/run2,10,all,Smoother (offline),9020,0.699,1.59,2.353,1.0
+tokyo/run2,10,outage,Smoother (offline),750,0.652,1.753,2.192,1.0
+tokyo/run2,30,all,GNSS hold,9020,54.952,145.522,316.973,1.0
+tokyo/run2,30,outage,GNSS hold,2250,109.464,223.392,316.973,1.0
+tokyo/run2,30,all,GNSS const. velocity,9020,28.149,70.322,172.542,1.0
+tokyo/run2,30,outage,GNSS const. velocity,2250,55.613,127.71,172.542,1.0
+tokyo/run2,30,all,ESKF,9020,2.063,3.904,19.529,1.0
+tokyo/run2,30,outage,ESKF,2250,3.496,8.43,15.583,1.0
+tokyo/run2,30,all,ESKF + constraints,9020,3.389,4.394,44.019,1.0
+tokyo/run2,30,outage,ESKF + constraints,2250,6.663,13.109,44.019,1.0
+tokyo/run2,30,all,Smoother (offline),9020,0.691,1.517,2.297,1.0
+tokyo/run2,30,outage,Smoother (offline),2250,0.75,1.965,2.295,1.0
+tokyo/run2,60,all,GNSS hold,9020,125.051,300.325,435.593,1.0
+tokyo/run2,60,outage,GNSS hold,4500,176.873,345.604,435.593,1.0
+tokyo/run2,60,all,GNSS const. velocity,9020,95.026,255.294,429.398,1.0
+tokyo/run2,60,outage,GNSS const. velocity,4500,134.383,309.11,429.398,1.0
+tokyo/run2,60,all,ESKF,9020,11.765,29.401,73.757,1.0
+tokyo/run2,60,outage,ESKF,4500,16.594,40.319,73.757,1.0
+tokyo/run2,60,all,ESKF + constraints,9020,16.586,23.793,176.058,1.0
+tokyo/run2,60,outage,ESKF + constraints,4500,23.47,41.244,176.058,1.0
+tokyo/run2,60,all,Smoother (offline),9020,0.875,1.69,4.062,1.0
+tokyo/run2,60,outage,Smoother (offline),4500,1.092,1.905,4.062,1.0
+tokyo/run3,0,all,GNSS hold,15103,6.902,8.03,107.227,1.0
+tokyo/run3,0,all,GNSS const. velocity,15103,4.981,7.735,75.62,1.0
+tokyo/run3,0,all,ESKF,15103,2.796,6.44,19.185,1.0
+tokyo/run3,0,all,ESKF + constraints,15103,2.807,6.596,18.89,1.0
+tokyo/run3,0,all,Smoother (offline),15103,2.029,4.204,11.864,1.0
+tokyo/run3,10,all,GNSS hold,15103,12.895,16.088,154.825,1.0
+tokyo/run3,10,outage,GNSS hold,1250,37.993,96.419,154.825,1.0
+tokyo/run3,10,all,GNSS const. velocity,15103,5.381,8.65,75.62,1.0
+tokyo/run3,10,outage,GNSS const. velocity,1250,8.173,16.147,48.562,1.0
+tokyo/run3,10,all,ESKF,15103,2.967,6.568,25.373,1.0
+tokyo/run3,10,outage,ESKF,1250,2.642,2.865,12.345,1.0
+tokyo/run3,10,all,ESKF + constraints,15103,2.876,6.664,22.418,1.0
+tokyo/run3,10,outage,ESKF + constraints,1250,2.591,3.174,12.015,1.0
+tokyo/run3,10,all,Smoother (offline),15103,1.951,4.215,11.507,1.0
+tokyo/run3,10,outage,Smoother (offline),1250,2.279,4.143,11.366,1.0
+tokyo/run3,30,all,GNSS hold,15103,53.321,134.888,422.668,1.0
+tokyo/run3,30,outage,GNSS hold,3750,106.301,235.005,422.668,1.0
+tokyo/run3,30,all,GNSS const. velocity,15103,25.95,43.196,225.503,1.0
+tokyo/run3,30,outage,GNSS const. velocity,3750,51.449,131.24,225.503,1.0
+tokyo/run3,30,all,ESKF,15103,4.232,6.429,60.09,1.0
+tokyo/run3,30,outage,ESKF,3750,3.96,11.524,15.229,1.0
+tokyo/run3,30,all,ESKF + constraints,15103,3.773,5.948,49.19,1.0
+tokyo/run3,30,outage,ESKF + constraints,3750,4.037,11.728,30.46,1.0
+tokyo/run3,30,all,Smoother (offline),15103,1.839,3.207,11.797,1.0
+tokyo/run3,30,outage,Smoother (offline),3750,1.789,3.471,11.706,1.0
+tokyo/run3,60,all,GNSS hold,15103,142.558,343.039,749.449,1.0
+tokyo/run3,60,outage,GNSS hold,7500,202.226,396.41,749.449,1.0
+tokyo/run3,60,all,GNSS const. velocity,15103,123.188,320.352,590.673,1.0
+tokyo/run3,60,outage,GNSS const. velocity,7500,174.774,389.13,590.673,1.0
+tokyo/run3,60,all,ESKF,15103,11.403,25.881,73.62,1.0
+tokyo/run3,60,outage,ESKF,7500,15.981,37.455,73.62,1.0
+tokyo/run3,60,all,ESKF + constraints,15103,19.367,35.884,164.802,1.0
+tokyo/run3,60,outage,ESKF + constraints,7500,27.349,65.972,164.802,1.0
+tokyo/run3,60,all,Smoother (offline),15103,2.662,5.45,13.694,1.0
+tokyo/run3,60,outage,Smoother (offline),7500,2.949,6.438,13.694,1.0
+nagoya/run1,0,all,GNSS hold,7214,19.583,40.427,178.16,1.0
+nagoya/run1,0,all,GNSS const. velocity,7214,16.842,37.685,132.411,1.0
+nagoya/run1,0,all,ESKF,7214,4.516,7.326,34.159,1.0
+nagoya/run1,0,all,ESKF + constraints,7214,2.098,4.87,15.313,1.0
+nagoya/run1,0,all,Smoother (offline),7214,0.88,2.17,2.891,1.0
+nagoya/run1,10,all,GNSS hold,7214,21.353,48.227,178.16,1.0
+nagoya/run1,10,outage,GNSS hold,600,29.939,67.215,102.881,1.0
+nagoya/run1,10,all,GNSS const. velocity,7214,16.773,37.556,132.411,1.0
+nagoya/run1,10,outage,GNSS const. velocity,600,9.765,23.318,50.077,1.0
+nagoya/run1,10,all,ESKF,7214,5.129,8.328,37.72,1.0
+nagoya/run1,10,outage,ESKF,600,1.164,2.176,3.393,1.0
+nagoya/run1,10,all,ESKF + constraints,7214,2.246,5.132,16.071,1.0
+nagoya/run1,10,outage,ESKF + constraints,600,1.098,2.148,2.148,1.0
+nagoya/run1,10,all,Smoother (offline),7214,0.916,2.177,2.972,1.0
+nagoya/run1,10,outage,Smoother (offline),600,0.869,1.771,1.89,1.0
+nagoya/run1,30,all,GNSS hold,7214,37.449,106.415,194.848,1.0
+nagoya/run1,30,outage,GNSS hold,1800,64.949,152.75,194.848,1.0
+nagoya/run1,30,all,GNSS const. velocity,7214,29.484,70.406,246.008,1.0
+nagoya/run1,30,outage,GNSS const. velocity,1800,50.48,120.84,246.008,1.0
+nagoya/run1,30,all,ESKF,7214,4.808,9.656,34.024,1.0
+nagoya/run1,30,outage,ESKF,1800,5.691,13.936,31.754,1.0
+nagoya/run1,30,all,ESKF + constraints,7214,2.849,6.282,20.336,1.0
+nagoya/run1,30,outage,ESKF + constraints,1800,3.975,10.266,20.336,1.0
+nagoya/run1,30,all,Smoother (offline),7214,1.032,2.332,3.376,1.0
+nagoya/run1,30,outage,Smoother (offline),1800,1.179,2.178,3.376,1.0
+nagoya/run1,60,all,GNSS hold,7214,77.905,215.47,294.255,1.0
+nagoya/run1,60,outage,GNSS hold,3600,107.827,237.51,293.823,1.0
+nagoya/run1,60,all,GNSS const. velocity,7214,91.144,193.63,581.342,1.0
+nagoya/run1,60,outage,GNSS const. velocity,3600,127.63,315.397,581.342,1.0
+nagoya/run1,60,all,ESKF,7214,24.591,47.356,191.502,1.0
+nagoya/run1,60,outage,ESKF,3600,34.596,83.833,191.502,1.0
+nagoya/run1,60,all,ESKF + constraints,7214,15.423,32.647,124.793,1.0
+nagoya/run1,60,outage,ESKF + constraints,3600,21.118,44.71,124.793,1.0
+nagoya/run1,60,all,Smoother (offline),7214,1.704,2.634,10.264,1.0
+nagoya/run1,60,outage,Smoother (offline),3600,1.971,3.204,10.264,1.0
+nagoya/run2,0,all,GNSS hold,9161,8.945,19.981,71.347,1.0
+nagoya/run2,0,all,GNSS const. velocity,9161,8.647,19.522,71.347,1.0
+nagoya/run2,0,all,ESKF,9161,2.172,4.746,9.714,1.0
+nagoya/run2,0,all,ESKF + constraints,9161,1.866,3.961,8.76,1.0
+nagoya/run2,0,all,Smoother (offline),9161,1.558,4.059,4.329,1.0
+nagoya/run2,10,all,GNSS hold,9161,13.147,28.356,131.726,1.0
+nagoya/run2,10,outage,GNSS hold,750,34.193,81.523,131.726,1.0
+nagoya/run2,10,all,GNSS const. velocity,9161,9.65,22.839,71.347,1.0
+nagoya/run2,10,outage,GNSS const. velocity,750,15.879,36.516,46.358,1.0
+nagoya/run2,10,all,ESKF,9161,2.302,5.173,10.072,1.0
+nagoya/run2,10,outage,ESKF,750,2.323,6.446,6.606,1.0
+nagoya/run2,10,all,ESKF + constraints,9161,2.004,4.528,8.941,1.0
+nagoya/run2,10,outage,ESKF + constraints,750,1.868,4.877,5.132,1.0
+nagoya/run2,10,all,Smoother (offline),9161,1.686,4.214,4.53,1.0
+nagoya/run2,10,outage,Smoother (offline),750,1.548,4.155,4.215,1.0
+nagoya/run2,30,all,GNSS hold,9161,43.907,100.578,299.135,1.0
+nagoya/run2,30,outage,GNSS hold,2250,87.264,213.156,299.135,1.0
+nagoya/run2,30,all,GNSS const. velocity,9161,27.229,63.318,173.852,1.0
+nagoya/run2,30,outage,GNSS const. velocity,2250,52.776,123.003,173.852,1.0
+nagoya/run2,30,all,ESKF,9161,4.848,8.879,37.856,1.0
+nagoya/run2,30,outage,ESKF,2250,7.012,13.919,37.856,1.0
+nagoya/run2,30,all,ESKF + constraints,9161,3.898,7.344,33.139,1.0
+nagoya/run2,30,outage,ESKF + constraints,2250,5.737,10.45,33.139,1.0
+nagoya/run2,30,all,Smoother (offline),9161,2.251,6.06,6.502,1.0
+nagoya/run2,30,outage,Smoother (offline),2250,2.371,5.473,6.5,1.0
+nagoya/run2,60,all,GNSS hold,9161,101.11,274.721,466.014,1.0
+nagoya/run2,60,outage,GNSS hold,4500,143.991,307.194,466.014,1.0
+nagoya/run2,60,all,GNSS const. velocity,9161,83.217,199.734,412.695,1.0
+nagoya/run2,60,outage,GNSS const. velocity,4500,118.402,244.2,412.695,1.0
+nagoya/run2,60,all,ESKF,9161,21.276,41.164,167.341,1.0
+nagoya/run2,60,outage,ESKF,4500,30.092,61.426,167.341,1.0
+nagoya/run2,60,all,ESKF + constraints,9161,13.648,29.199,88.179,1.0
+nagoya/run2,60,outage,ESKF + constraints,4500,18.524,45.246,88.179,1.0
+nagoya/run2,60,all,Smoother (offline),9161,2.61,6.936,7.827,1.0
+nagoya/run2,60,outage,Smoother (offline),4500,2.804,6.718,7.827,1.0
+nagoya/run3,0,all,GNSS hold,5013,6.72,17.436,35.852,1.0
+nagoya/run3,0,all,GNSS const. velocity,5013,6.697,17.436,35.852,1.0
+nagoya/run3,0,all,ESKF,5013,4.149,12.458,16.358,1.0
+nagoya/run3,0,all,ESKF + constraints,5013,3.078,8.268,11.132,1.0
+nagoya/run3,0,all,Smoother (offline),5013,2.184,5.662,5.762,1.0
+nagoya/run3,10,all,GNSS hold,5013,8.382,19.216,58.354,1.0
+nagoya/run3,10,outage,GNSS hold,400,19.716,46.047,58.354,1.0
+nagoya/run3,10,all,GNSS const. velocity,5013,6.753,17.213,35.852,1.0
+nagoya/run3,10,outage,GNSS const. velocity,400,9.14,19.393,19.447,1.0
+nagoya/run3,10,all,ESKF,5013,4.122,12.428,16.528,1.0
+nagoya/run3,10,outage,ESKF,400,5.026,13.414,13.423,1.0
+nagoya/run3,10,all,ESKF + constraints,5013,2.996,8.203,10.67,1.0
+nagoya/run3,10,outage,ESKF + constraints,400,3.546,8.623,8.623,1.0
+nagoya/run3,10,all,Smoother (offline),5013,2.06,5.279,5.355,1.0
+nagoya/run3,10,outage,Smoother (offline),400,2.376,5.284,5.288,1.0
+nagoya/run3,30,all,GNSS hold,5013,24.007,55.421,136.477,1.0
+nagoya/run3,30,outage,GNSS hold,1200,47.764,117.16,136.477,1.0
+nagoya/run3,30,all,GNSS const. velocity,5013,11.057,19.864,93.961,1.0
+nagoya/run3,30,outage,GNSS const. velocity,1200,19.623,47.35,93.961,1.0
+nagoya/run3,30,all,ESKF,5013,5.071,12.549,39.317,1.0
+nagoya/run3,30,outage,ESKF,1200,8.18,13.837,39.317,1.0
+nagoya/run3,30,all,ESKF + constraints,5013,3.915,8.711,29.234,1.0
+nagoya/run3,30,outage,ESKF + constraints,1200,6.463,12.739,29.234,1.0
+nagoya/run3,30,all,Smoother (offline),5013,1.866,4.53,4.632,1.0
+nagoya/run3,30,outage,Smoother (offline),1200,2.126,4.523,4.543,1.0
+nagoya/run3,60,all,GNSS hold,5013,84.995,216.324,437.516,1.0
+nagoya/run3,60,outage,GNSS hold,2400,122.638,287.629,437.516,1.0
+nagoya/run3,60,all,GNSS const. velocity,5013,70.615,163.947,436.197,1.0
+nagoya/run3,60,outage,GNSS const. velocity,2400,101.815,234.879,436.197,1.0
+nagoya/run3,60,all,ESKF,5013,26.132,56.554,194.876,1.0
+nagoya/run3,60,outage,ESKF,2400,37.602,87.091,194.876,1.0
+nagoya/run3,60,all,ESKF + constraints,5013,14.396,32.319,98.913,1.0
+nagoya/run3,60,outage,ESKF + constraints,2400,20.56,52.194,98.913,1.0
+nagoya/run3,60,all,Smoother (offline),5013,2.707,7.157,7.442,1.0
+nagoya/run3,60,outage,Smoother (offline),2400,2.856,7.149,7.442,1.0
